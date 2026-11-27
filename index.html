@@ -6699,5 +6699,22 @@ async function loadCatHidden() {
 })();
 
 </script>
+<style>
+/* V42 - Con chuot phat sang (cursorGlow) giong cac bai giang tuong tac tren web HoangPro */
+#cursorGlow{position:fixed;width:420px;height:420px;border-radius:50%;pointer-events:none;z-index:1;background:radial-gradient(circle,rgba(129,140,248,.14),rgba(45,212,191,.07) 45%,transparent 70%);transform:translate(-50%,-50%);left:-500px;top:-500px}
+@media (pointer:coarse){#cursorGlow{display:none}}
+</style>
+<div id="cursorGlow"></div>
+<script>
+/* V42 - Halo phat sang chay theo chuot, duoi theo kieu lech mem (lerp .08) nhu ban goc */
+(function () {
+  var g = document.getElementById('cursorGlow');
+  if (!g) return;
+  if (window.matchMedia && matchMedia('(pointer: coarse)').matches) return;
+  var mx = -500, my = -500, gx = -500, gy = -500, seen = false;
+  document.addEventListener('pointermove', function (e) { mx = e.clientX; my = e.clientY; if (!seen) { gx = mx; gy = my; seen = true; } }, { passive: true });
+  (function loop() { gx += (mx - gx) * .08; gy += (my - gy) * .08; g.style.left = gx + 'px'; g.style.top = gy + 'px'; requestAnimationFrame(loop); })();
+})();
+</script>
 </body>
 </html>
