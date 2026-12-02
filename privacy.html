@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Chính sách bảo mật — HOANGPRO</title>
+<style>
+body{margin:0;background:#070B18;color:#EDF3FF;font-family:-apple-system,'Segoe UI',Roboto,Arial,sans-serif;line-height:1.65}
+.wrap{max-width:100%;padding:28px 32px 48px}
+@media(max-width:640px){.wrap{padding:22px 16px 40px}}
+h1{color:#FFE9A8;font-size:26px;border-bottom:3px solid #FFC93C;padding-bottom:10px}
+h2{color:#7FD8FF;font-size:19px;margin-top:28px}
+a{color:#35D6FF}
+.small{color:#9DB2CE;font-size:13.5px}
+.card{background:#0E1830;border:1px solid rgba(125,165,225,.28);border-radius:14px;padding:16px 18px;margin-top:14px}
+table{width:100%;border-collapse:collapse;margin-top:10px}
+th,td{border:1px solid rgba(125,165,225,.28);padding:8px 10px;text-align:left;font-size:14.5px;vertical-align:top}
+th{color:#FFE9A8}
+.home{display:inline-block;margin-bottom:14px;color:#FFE9A8;text-decoration:none;border:1px solid rgba(255,201,60,.55);padding:7px 14px;border-radius:999px}
+.home:hover{background:rgba(255,201,60,.12)}
+footer{margin-top:36px;border-top:2px solid #C98F4E;padding-top:12px;color:#E3B878;font-size:13px;text-align:center}
+footer nav{margin-bottom:8px}
+footer nav a{margin:0 8px}
+</style>
+</head>
+<body>
+<div class="wrap">
+<a class="home" href="/">← Trang chủ HOANGPRO</a>
+<h1>Chính sách bảo mật — HOANGPRO</h1>
+<p class="small">Ngày hiệu lực: 02/12/2026 · Áp dụng cho trang HOANGPRO tại hoangpro.vercel.app (trang menu học tập và trợ lý AI Bit của hệ sinh thái HoangPro). Các trang nội dung được liên kết/nhúng từ trang này có chính sách riêng tại trang của chúng.</p>
+
+<div class="card">
+<h2>1. Nguyên tắc chung</h2>
+<p>HOANGPRO là trang menu học tập tổng hợp (danh mục, bài học, đề trắc nghiệm) kèm trợ lý AI Bit, do Hoàng Kim Long sở hữu và vận hành. Trang <b>có tài khoản người dùng và có tính năng nạp Xu/mua gói</b> phục vụ việc mở nội dung trả phí trong trang; dữ liệu tài khoản được lưu trên hạ tầng Google của chủ sở hữu như mô tả ở mục 2. Trang <b>không quảng cáo, không tích hợp bất kỳ công cụ theo dõi/đo lường nào</b> (không Google Analytics, không pixel quảng cáo) và không đặt cookie.</p>
+
+<h2>2. Dữ liệu ứng dụng xử lý</h2>
+<p><b>a) Lưu trên máy chủ của chủ sở hữu (Google Apps Script + Google Sheet thuộc tài khoản Google của chủ sở hữu):</b></p>
+<table>
+<tr><th>Dữ liệu</th><th>Mục đích</th></tr>
+<tr><td>Tài khoản: tên đăng nhập, mật khẩu (chỉ lưu dạng băm ở phía máy chủ), email khôi phục khi bạn dùng chức năng quên mật khẩu</td><td>Đăng ký, đăng nhập và khôi phục tài khoản</td></tr>
+<tr><td>Số dư Xu, gói đã mua, thời hạn gói và trạng thái tự gia hạn</td><td>Vận hành việc mở nội dung trả phí trong trang</td></tr>
+<tr><td>Đơn nạp Xu bạn tạo (số tiền, gói chọn, trạng thái duyệt)</td><td>Để Admin đối chiếu chuyển khoản và cộng Xu/kích hoạt gói</td></tr>
+<tr><td>Kết quả làm bài trắc nghiệm gắn với tài khoản của bạn</td><td>Hiển thị kết quả và lịch sử học tập của chính bạn</td></tr>
+<tr><td>Nội dung form Liên hệ Admin: họ tên, email, tiêu đề, nội dung bạn gửi</td><td>Để Admin đọc và phản hồi hỗ trợ qua email</td></tr>
+<tr><td>Dữ liệu quản trị (danh mục, bài đăng, menu) — chỉ do Admin nhập</td><td>Hiển thị nội dung của trang</td></tr>
+</table>
+<p><b>b) Lưu trên thiết bị của bạn (localStorage của trình duyệt):</b></p>
+<table>
+<tr><th>Khoá / nhóm khoá</th><th>Mục đích</th></tr>
+<tr><td>hoangpro_gemini_api_key, hoangpro_gemini_api_keys, hoangpro_gemini_api_key_index</td><td>API key Gemini do <b>chính bạn</b> nhập để dùng trợ lý Bit; chỉ lưu trên trình duyệt của bạn, không gửi về máy chủ của chủ sở hữu</td></tr>
+<tr><td>hoangpro_ai_voice, hoangpro_ai_model, hoangpro_ai_listen, hoangpro_ai_autoread</td><td>Tuỳ chọn giọng đọc, mô hình và hành vi của trợ lý Bit do bạn đặt</td></tr>
+<tr><td>hoangpro_bgm_on, hoangpro_bgm_track, hoangpro_space_on, hoangpro_space_crisp</td><td>Tuỳ chọn nhạc nền và nền vũ trụ của trang</td></tr>
+<tr><td>hoangpro_last_quiz_result và các khoá trạng thái gói/hạn dùng theo tài khoản</td><td>Nhớ kết quả làm bài gần nhất và trạng thái gói trên thiết bị này</td></tr>
+<tr><td>cfg_price_*, cfg_free_limit, cfg_menu_mode, cfg_promo_percent</td><td>Bản sao cấu hình giá và chế độ hiển thị do Admin công bố, để trang hiển thị nhanh</td></tr>
+</table>
+<p><b>c) Dữ liệu được gửi tới dịch vụ AI:</b> khi bạn trò chuyện với trợ lý Bit, nội dung tin nhắn của bạn (và ảnh chụp màn hình nếu bạn chủ động bấm Chia sẻ màn hình cho Bit) được gửi thẳng từ trình duyệt của bạn tới <b>Google Gemini API</b> bằng API key của chính bạn để tạo câu trả lời. Chủ sở hữu không nhận, không lưu nội dung trò chuyện này trên máy chủ của mình. Việc Google xử lý nội dung tuân theo chính sách của Google và điều kiện của API key bạn dùng.</p>
+<p><b>d) Tài nguyên tải từ bên thứ ba:</b> trang tải thư viện giao diện và đọc bảng tính từ CDN (Tailwind, SheetJS) và phông chữ từ Google Fonts. Các nhà cung cấp này có thể ghi nhận địa chỉ IP của bạn theo chính sách của họ, tương tự mọi trang web khác.</p>
+<p><b>Quyền của bạn (theo Nghị định 13/2023/NĐ-CP):</b> bạn có quyền truy cập, chỉnh sửa và yêu cầu xoá dữ liệu cá nhân của mình. Dữ liệu trên thiết bị, bạn tự xoá bằng cách xoá dữ liệu trang trong trình duyệt. Dữ liệu tài khoản trên máy chủ, gửi yêu cầu tới email ở mục 7 — chủ sở hữu sẽ xoá tài khoản và dữ liệu liên quan trên Google Sheet và phản hồi khi hoàn tất.</p>
+
+<h2>3. Quyền truy cập thiết bị</h2>
+<p>Trang web không xin quyền camera, vị trí hay danh bạ. Các quyền chỉ phát sinh khi bạn chủ động bấm chức năng tương ứng: <b>chia sẻ màn hình</b> khi bạn bấm Chia sẻ màn hình trong khung Bit (trình duyệt hiện hộp chọn cửa sổ/tab và hỏi ý bạn trước; chỉ khung hình bạn chọn mới được chụp để gửi cho Gemini), <b>micro</b> khi bạn bấm nút nói trong khung chat Bit (nhận dạng giọng nói do trình duyệt của bạn thực hiện), và <b>chọn tệp</b> khi Admin nhập đề trắc nghiệm từ file Excel/CSV. Từ chối quyền không ảnh hưởng các phần còn lại của trang.</p>
+
+<h2>4. Chia sẻ dữ liệu</h2>
+<p>Chủ sở hữu <b>không bán, không cho thuê, không chia sẻ</b> dữ liệu của người dùng cho bất kỳ bên nào ngoài các bên đã nêu ở mục 2 trong đúng phạm vi kỹ thuật đó: Google (Apps Script/Google Sheet lưu dữ liệu tài khoản của trang; Gemini API khi bạn dùng Bit bằng key của bạn; Google Fonts) và các CDN phục vụ thư viện tĩnh (Tailwind, SheetJS).</p>
+
+<h2>5. Trẻ em</h2>
+<p>HOANGPRO là trang học tập, có học sinh sử dụng. Học sinh nên dùng tài khoản do giáo viên/phụ huynh hướng dẫn; dữ liệu tài khoản và kết quả làm bài của học sinh được xử lý đúng như mô tả ở mục 2, không dùng cho quảng cáo hay bất kỳ mục đích nào khác. Phụ huynh/giáo viên có thể yêu cầu xoá dữ liệu của học sinh qua email ở mục 7.</p>
+
+<h2>6. Thay đổi chính sách</h2>
+<p>Khi hành vi của trang thay đổi (thêm tính năng xử lý dữ liệu, thêm nhà cung cấp), chính sách này sẽ được cập nhật tại chính địa chỉ này kèm ngày hiệu lực mới, trước hoặc cùng lúc với thay đổi đó.</p>
+
+<h2>7. Liên hệ</h2>
+<p>Chủ sở hữu: Hoàng Kim Long — Email: tonyhoang.oliver@gmail.com</p>
+</div>
+
+<footer>
+<nav>
+<a href="/privacy">Chính sách bảo mật</a>·
+<a href="/terms">Điều khoản sử dụng</a>·
+<a href="/cookie">Chính sách cookie</a>·
+<a href="/refund">Hoàn tiền &amp; hỗ trợ</a>
+</nav>
+<div>© By Hoang Kim Long - Email: tonyhoang.oliver@gmail.com</div>
+</footer>
+</div>
+</body>
+</html>
